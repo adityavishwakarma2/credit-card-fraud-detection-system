@@ -1,0 +1,178 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* LOGIN PAGE STYLES */
+/* Login Page Background */
+#login-section {
+    background: linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url('C:/Users/lalit/OneDrive/Desktop/ccfd1.jpg')no-repeat center center fixed;/*background image with gradient*/
+    background-size: cover; /* Ensure image covers the entire section */
+    min-height: 100vh; /* Full viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Header for Login Page */
+header {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Login & OTP Card */
+.card {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card h2 {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.card .form-label {
+    font-weight: 600;
+    color: #444;
+}
+
+.card .form-control {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 12px;
+    font-size: 1rem;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.card .form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+
+.card .btn-primary {
+    background-color: #007bff;
+    border: none;
+    font-weight: 700;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.card .btn-primary:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* OTP Form */
+.otp-card {
+    display: none;
+}
+
+/* DASHBOARD PAGE STYLES */
+/* Dashboard Section Background */
+#dashboard-section {
+    background: linear-gradient(
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.85)
+        ),
+        url('C:/Users/lalit/OneDrive/Desktop/myproject/ccfd3.jpg')no-repeat center center fixed;
+    background-size: cover;
+    padding-top: 80px; /* Account for fixed header */
+    min-height: 100vh;
+    color: #fff;
+    padding: 20px;
+}
+
+/* Dashboard Content */
+#dashboard-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#dashboard-content .text-start {
+    text-align: left !important;
+}
+
+#dashboard-content h1,
+#dashboard-content h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 0px 4px 8px rgba(0, 0, 0, 0.7);
+}
+
+#dashboard-content h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffc107;
+}
+
+#dashboard-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#dashboard-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #1e1e1e;
+    color: #bbb;
+    padding: 15px;
+    text-align: center;
+    border-top: 3px solid #444;
+    font-size: 0.9rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    #dashboard-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        width: 90%;
+        padding: 20px;
+    }
+}

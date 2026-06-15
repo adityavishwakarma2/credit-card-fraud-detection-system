@@ -1,0 +1,90 @@
+/* Fraud Check Section Background */
+#fraud-check-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('./ccfd3.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Center the content vertically */
+    padding: 0 20px;
+}
+
+/* Center the Form */
+.card {
+    width: 500px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    margin-top: 0; /* Remove top margin to allow proper centering */
+}
+
+/* Results Styling */
+#fraud-results {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 600px;
+    text-align: left;
+}
+
+#fraud-results table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#fraud-results th,
+#fraud-results td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+#fraud-results th {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+    text-align: left;
+}
+
+#fraud-results td {
+    background: #f9f9f9;
+}
+
+#fraud-results tr:nth-child(even) td {
+    background-color: #f2f2f2;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    #fraud-check-section {
+        padding: 20px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    #fraud-results {
+        padding: 10px;
+    }
+}
